@@ -19,3 +19,41 @@ Liceità del trattamento
 a) l'interessato ha espresso il consenso al trattamento dei propri dati personali per una o più specifiche finalità;
 
 b) il trattamento è necessario all'esecuzione di un contratto di cui l'interessato è parte o all'esecuzione di misure precontrattuali adottate su richiesta dello stesso;
+
+Articolo 12
+
+Informazioni, comunicazioni e modalità trasparenti per l'esercizio dei diritti dell'interessato
+
+1. Il titolare del trattamento adotta misure appropriate per fornire all'interessato tutte le informazioni di cui agli articoli 13 e 14 e le comunicazioni di cui agli articoli da 15 a 22 e all'articolo 34 relative al trattamento in forma concisa, trasparente, intelligibile e facilmente accessibile, con un linguaggio semplice e chiaro, in particolare nel caso di informazioni destinate specificamente ai minori. Le informazioni sono fornite per iscritto o con altri mezzi, anche, se del caso, con mezzi elettronici. Se richiesto dall'interessato, le informazioni possono essere fornite oralmente, purché sia comprovata con altri mezzi l'identità dell'interessato.
+
+2. Il titolare del trattamento agevola l'esercizio dei diritti dell'interessato ai sensi degli articoli da 15 a 22. Nei casi di cui all'articolo 11, paragrafo 2, il titolare del trattamento non può rifiutare di soddisfare la richiesta dell'interessato al fine di esercitare i suoi diritti ai sensi degli articoli da 15 a 22, salvo che il titolare del trattamento dimostri che non è in grado di identificare l'interessato.
+
+Articolo 13
+
+Informazioni da fornire qualora i dati personali siano raccolti presso l'interessato
+
+1. In caso di raccolta presso l'interessato di dati che lo riguardano, il titolare del trattamento fornisce all'interessato, nel momento in cui i dati personali sono ottenuti, le seguenti informazioni:
+
+a) l'identità e i dati di contatto del titolare del trattamento e, ove applicabile, del suo rappresentante;
+
+b) i dati di contatto del responsabile della protezione dei dati, ove applicabile;
+
+c) le finalità del trattamento cui sono destinati i dati personali nonché la base giuridica del trattamento;
+
+d) qualora il trattamento si basi sull'articolo 6, paragrafo 1, lettera f), i legittimi interessi perseguiti dal titolare del trattamento o da terzi;
+
+e) gli eventuali destinatari o le eventuali categorie di destinatari dei dati personali;
+
+Articolo 14
+
+Informazioni da fornire qualora i dati personali non siano stati ottenuti presso l'interessato
+
+1. Qualora i dati non siano stati ottenuti presso l'interessato, il titolare del trattamento fornisce all'interessato le seguenti informazioni:
+
+a) l'identità e i dati di contatto del titolare del trattamento e, ove applicabile, del suo rappresentante;
+
+b) i dati di contatto del responsabile della protezione dei dati, ove applicabile;
+
+c) le finalità del trattamento cui sono destinati i dati personali nonché la base giuridica del trattamento;
+
+d) le categorie di dati personali in questione;

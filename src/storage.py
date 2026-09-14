@@ -19,6 +19,7 @@ def store_chunks(
     chunks: list[str],
     embeddings: list[list[float]],
     collection_name: str,
+    source_filename: str,
 ) -> None:
     client = _get_client()
 
@@ -28,8 +29,16 @@ def store_chunks(
         pass
 
     collection = client.get_or_create_collection(collection_name)
-    ids = [str(i) for i in range(len(chunks))]
-    collection.add(ids=ids, documents=chunks, embeddings=embeddings)
+    ids = [f"{source_filename}_{i}" for i in range(len(chunks))]
+    metadatas = [
+        {"source": source_filename, "chunk_id": chunk_id} for chunk_id in ids
+    ]
+    collection.add(
+        ids=ids,
+        documents=chunks,
+        embeddings=embeddings,
+        metadatas=metadatas,
+    )
 
 
 def query_similar(
