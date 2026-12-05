@@ -1,0 +1,28 @@
+
+BASELINE (retrieve, top_k=5)
+Query                                                       P@3     R@3     P@5     R@5      RR
+---------------------------------------------------------------------------------------------
+Quali sono i principi applicabili al trattamento dei...   0.333   0.500   0.200   0.500   1.000
+Che cosa deve comprovare il titolare del trattamento?     0.333   1.000   0.200   1.000   0.500
+Quando il trattamento è lecito?                           0.667   1.000   0.400   1.000   1.000
+In che forma deve essere fornita l'informativa all'i...   0.333   0.500   0.400   1.000   1.000
+Il titolare può rifiutarsi di soddisfare una richies...   0.667   1.000   0.400   1.000   1.000
+Quali informazioni deve fornire il titolare se racco...   1.000   1.000   0.600   1.000   1.000
+Quali informazioni deve fornire il titolare se i dat...   0.667   1.000   0.400   1.000   0.500
+---------------------------------------------------------------------------------------------
+MEAN                                                      0.571   0.857   0.371   0.929   0.857
+
+RERANKED (retrieve_with_rerank, initial_k=8, final_k=5)
+Query                                                       P@3     R@3     P@5     R@5      RR
+---------------------------------------------------------------------------------------------
+Quali sono i principi applicabili al trattamento dei...   0.333   0.500   0.200   0.500   1.000
+Che cosa deve comprovare il titolare del trattamento?     0.333   1.000   0.200   1.000   1.000
+Quando il trattamento è lecito?                           0.333   0.500   0.400   1.000   1.000
+In che forma deve essere fornita l'informativa all'i...   0.667   1.000   0.400   1.000   1.000
+Il titolare può rifiutarsi di soddisfare una richies...   0.667   1.000   0.400   1.000   1.000
+Quali informazioni deve fornire il titolare se racco...   0.667   0.667   0.400   0.667   1.000
+Quali informazioni deve fornire il titolare se i dat...   0.333   0.500   0.200   0.500   1.000
+---------------------------------------------------------------------------------------------
+MEAN                                                      0.476   0.738   0.314   0.810   1.000
+
+CHECK responsabilizzazione: rank1=sample.txt_1  PASS

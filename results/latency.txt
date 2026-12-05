@@ -1,0 +1,15 @@
+
+BASELINE (retrieve_with_timing)
+Phase                  Mean (ms)
+--------------------------------
+embedding_ms               18.35
+chroma_query_ms             0.70
+total_ms                   19.05
+
+RERANKED (retrieve_with_rerank_and_timing)
+Phase                  Mean (ms)
+--------------------------------
+embedding_ms               11.53
+chroma_query_ms             0.64
+rerank_ms                  41.03
+total_ms                   53.20
